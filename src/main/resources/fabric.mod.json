@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "lyricsworld",
+  "version": "${version}",
+  "name": "Lyrics World",
+  "environment": "*",
+  "entrypoints": { "main": ["lyrics.LyricsMod"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4.1", "java": ">=25", "fabric-api": "*" }
+}
